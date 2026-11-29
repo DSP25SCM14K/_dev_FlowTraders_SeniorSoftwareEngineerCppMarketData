@@ -1,6 +1,6 @@
 # _dev_FlowTraders_SeniorSoftwareEngineerCppMarketData
 
-Role-specific portfolio for Dev Kumar with a market-data network-spine background illustration, animated packet canvas, rotating focus text, process diagram, project search/filter, and responsive layout. No LinkedIn or footer. Includes all 16 experience bullets from the résumé.
+Role-specific portfolio for Dev Kumar with a market-data network-spine background illustration, animated packet canvas, rotating focus text, process diagram, project search/filter, and responsive layout. No LinkedIn or footer. Includes all 15 experience bullets from the résumé.
 
 ## Company and role research
 
